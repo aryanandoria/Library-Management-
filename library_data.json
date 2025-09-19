@@ -1,0 +1,22 @@
+[ {
+  "id" : 1,
+  "title" : "Harry Potter",
+  "author" : "JK Rowling",
+  "available" : true,
+  "pageCount" : 500,
+  "itemType" : "Book"
+}, {
+  "id" : 2,
+  "title" : "Game of Thrones",
+  "author" : "G.G Martin",
+  "available" : true,
+  "pageCount" : 1500,
+  "itemType" : "Book"
+}, {
+  "id" : 3,
+  "title" : "Norwegian Wood",
+  "author" : "Haruki Murakami",
+  "available" : true,
+  "pageCount" : 700,
+  "itemType" : "Book"
+} ]
